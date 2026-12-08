@@ -4,3 +4,8 @@ openpyxl
 ezdxf
 plotly
 pdfplumber
+geopandas>=1.1
+matplotlib
+numpy
+pyproj
+shapely>=2
